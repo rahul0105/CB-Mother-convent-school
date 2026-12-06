@@ -1,7 +1,9 @@
 # CB Mother Convent School, Ghazipur — Website (Demo)
 
+**🔗 Live demo:** https://cb-mother-convent-school.vercel.app
+
 School website built with **Next.js 16 (App Router)** and **Tailwind CSS v4**.
-English at `/` and Hindi at `/hi`. Built by [Rahul Chourasia](https://rahulchourasia.in).
+English by default, Hindi via the language button (`/hi`). Built by [Rahul Chourasia](https://rahulchourasia.in).
 
 ## Features
 - English + Hindi versions (language switch in the navbar)
